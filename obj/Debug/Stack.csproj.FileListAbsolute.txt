@@ -1,0 +1,8 @@
+C:\Users\aisha_ppxjc2l\source\repos\Stack\bin\Debug\Stack.exe.config
+C:\Users\aisha_ppxjc2l\source\repos\Stack\bin\Debug\Stack.exe
+C:\Users\aisha_ppxjc2l\source\repos\Stack\bin\Debug\Stack.pdb
+C:\Users\aisha_ppxjc2l\source\repos\Stack\obj\Debug\Stack.csproj.AssemblyReference.cache
+C:\Users\aisha_ppxjc2l\source\repos\Stack\obj\Debug\Stack.csproj.CoreCompileInputs.cache
+C:\Users\aisha_ppxjc2l\source\repos\Stack\obj\Debug\Stack.exe
+C:\Users\aisha_ppxjc2l\source\repos\Stack\obj\Debug\Stack.pdb
+C:\Users\aisha_ppxjc2l\source\repos\Stack\obj\Debug\Stack.exe.config
